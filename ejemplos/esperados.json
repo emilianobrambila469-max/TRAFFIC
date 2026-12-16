@@ -1,0 +1,533 @@
+{
+  "complejo_dos_fases.trf": {
+    "caso": null,
+    "descripcion": "Programa complejo con errores de las dos fases (uno de cada tipo y sin cascadas)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E103",
+        "linea": 4,
+        "columna": 5
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 4,
+        "columna": 5
+      },
+      {
+        "codigo": "TR-E102",
+        "linea": 5,
+        "columna": 10
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 5,
+        "columna": 10
+      },
+      {
+        "codigo": "TR-E101",
+        "linea": 8,
+        "columna": 10
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 9,
+        "columna": 11
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 10,
+        "columna": 17
+      },
+      {
+        "codigo": "TR-E204",
+        "linea": 11,
+        "columna": 5
+      },
+      {
+        "codigo": "TR-E104",
+        "linea": 16,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E103",
+        "linea": 17,
+        "columna": 5
+      },
+      {
+        "codigo": "TR-E101",
+        "linea": 18,
+        "columna": 12
+      },
+      {
+        "codigo": "TR-E203",
+        "linea": 22,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-E202",
+        "linea": 24,
+        "columna": 1
+      }
+    ]
+  },
+  "e101_asignacion.trf": {
+    "caso": null,
+    "descripcion": "= aislado: TRAFFIC no tiene asignación (léxico); el sintáctico sugiere ==",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E101",
+        "linea": 1,
+        "columna": 10
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 1,
+        "columna": 10
+      }
+    ]
+  },
+  "e102_numero_con_punto.trf": {
+    "caso": null,
+    "descripcion": "Número con punto decimal: un solo error, no 3 + . + 14",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E102",
+        "linea": 1,
+        "columna": 12
+      }
+    ]
+  },
+  "e104_identificador_largo.trf": {
+    "caso": null,
+    "descripcion": "Identificador de 38 caracteres (máximo 31)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E104",
+        "linea": 1,
+        "columna": 4
+      }
+    ]
+  },
+  "e105_identificador_con_guion.trf": {
+    "caso": null,
+    "descripcion": "Identificador con un guion: un solo error, sin fragmentar en mi + variable",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E105",
+        "linea": 1,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 1,
+        "columna": 4
+      }
+    ]
+  },
+  "e105_letra_con_acento.trf": {
+    "caso": null,
+    "descripcion": "Identificador con ñ: un solo error",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E105",
+        "linea": 1,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 1,
+        "columna": 4
+      }
+    ]
+  },
+  "e106_cadena_no_cerrada.trf": {
+    "caso": null,
+    "descripcion": "Cadena sin cerrar; el análisis sigue en la línea siguiente",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E106",
+        "linea": 2,
+        "columna": 1
+      }
+    ]
+  },
+  "e107_comentario_no_cerrado.trf": {
+    "caso": null,
+    "descripcion": "Comentario de bloque sin cerrar hasta el fin del archivo",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E107",
+        "linea": 4,
+        "columna": 1
+      }
+    ]
+  },
+  "e108_escape_invalido.trf": {
+    "caso": null,
+    "descripcion": "Escape \\q inválido; la cadena se sigue leyendo",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E108",
+        "linea": 2,
+        "columna": 8
+      }
+    ]
+  },
+  "e201_cadena_fuera_de_lugar.trf": {
+    "caso": null,
+    "descripcion": "Una cadena válida donde la gramática no admite cadenas",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E201",
+        "linea": 2,
+        "columna": 1
+      }
+    ]
+  },
+  "e201_dos_luces_en_una_linea.trf": {
+    "caso": null,
+    "descripcion": "Dos instrucciones en la misma línea",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E201",
+        "linea": 1,
+        "columna": 11
+      }
+    ]
+  },
+  "e204_si_anidado.trf": {
+    "caso": null,
+    "descripcion": "SI dentro de otro bloque",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E204",
+        "linea": 2,
+        "columna": 5
+      }
+    ]
+  },
+  "e302_duracion_mayor_a_una_hora.trf": {
+    "caso": null,
+    "descripcion": "Duración de 3601 s fuera de rango (S-02)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E302",
+        "linea": 1,
+        "columna": 7
+      }
+    ]
+  },
+  "e303_entero_fuera_de_rango.trf": {
+    "caso": null,
+    "descripcion": "3000000000 no cabe en 32 bits con signo (S-03)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E303",
+        "linea": 1,
+        "columna": 12
+      }
+    ]
+  },
+  "fin_en_minusculas.trf": {
+    "caso": null,
+    "descripcion": "Fin no es palabra reservada (léxico); el sintáctico lo corrige a FIN, así que el bloque cierra y no hay SI sin FIN",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E103",
+        "linea": 3,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 3,
+        "columna": 1
+      }
+    ]
+  },
+  "lexicos_seis_tipos.trf": {
+    "caso": null,
+    "descripcion": "Los seis tipos de error léxico (A–F) en una sola pasada, con código válido entre ellos",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E101",
+        "linea": 2,
+        "columna": 13
+      },
+      {
+        "codigo": "TR-E106",
+        "linea": 7,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-E102",
+        "linea": 8,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E105",
+        "linea": 11,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 11,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E108",
+        "linea": 13,
+        "columna": 8
+      },
+      {
+        "codigo": "TR-E107",
+        "linea": 15,
+        "columna": 1
+      }
+    ]
+  },
+  "semantica_varios.trf": {
+    "caso": null,
+    "descripcion": "Varias reglas semánticas en un mismo programa",
+    "diagnosticos": [
+      {
+        "codigo": "TR-W303",
+        "linea": 4,
+        "columna": 5
+      },
+      {
+        "codigo": "TR-E302",
+        "linea": 4,
+        "columna": 10
+      },
+      {
+        "codigo": "TR-E301",
+        "linea": 6,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-W302",
+        "linea": 11,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-W304",
+        "linea": 11,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-W301",
+        "linea": 13,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E302",
+        "linea": 14,
+        "columna": 11
+      }
+    ]
+  },
+  "tc02_caracter_ilegal.trf": {
+    "caso": "TC-02",
+    "descripcion": "Carácter ilegal @ dentro de un número",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E101",
+        "linea": 1,
+        "columna": 13
+      }
+    ]
+  },
+  "tc04_duracion_mal_formada.trf": {
+    "caso": "TC-04",
+    "descripcion": "60seg se reporta completo, no se parte en 60s + eg",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E102",
+        "linea": 2,
+        "columna": 11
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 2,
+        "columna": 11
+      }
+    ]
+  },
+  "tc05_si_en_minusculas.trf": {
+    "caso": "TC-05",
+    "descripcion": "Si no es palabra reservada (léxico); el sintáctico sugiere SI y analiza el bloque completo",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E103",
+        "linea": 1,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 1,
+        "columna": 1
+      }
+    ]
+  },
+  "tc06_si_sin_fin.trf": {
+    "caso": "TC-06",
+    "descripcion": "El archivo termina dentro de un bloque SI",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E202",
+        "linea": 1,
+        "columna": 1
+      }
+    ]
+  },
+  "tc07_fin_sin_si.trf": {
+    "caso": "TC-07",
+    "descripcion": "FIN fuera de un bloque",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E203",
+        "linea": 2,
+        "columna": 1
+      }
+    ]
+  },
+  "tc08_falta_unidad.trf": {
+    "caso": "TC-08",
+    "descripcion": "VERDE 60: se esperaba una duración",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E201",
+        "linea": 2,
+        "columna": 11
+      }
+    ]
+  },
+  "tc09_sensor_no_declarado.trf": {
+    "caso": "TC-09",
+    "descripcion": "velocidad no es un sensor (S-01)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E301",
+        "linea": 1,
+        "columna": 4
+      }
+    ]
+  },
+  "tc10_duracion_cero.trf": {
+    "caso": "TC-10",
+    "descripcion": "Duración de 0 s fuera de rango (S-02)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E302",
+        "linea": 1,
+        "columna": 6
+      }
+    ]
+  },
+  "tc11_condicion_constante.trf": {
+    "caso": "TC-11",
+    "descripcion": "5 > 3 es siempre verdadera (S-04)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-W301",
+        "linea": 1,
+        "columna": 4
+      }
+    ]
+  },
+  "varios_lexicos.trf": {
+    "caso": null,
+    "descripcion": "Los cuatro tipos de error léxico en una sola pasada (modo pánico)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-E103",
+        "linea": 1,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 1,
+        "columna": 1
+      },
+      {
+        "codigo": "TR-E101",
+        "linea": 1,
+        "columna": 10
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 1,
+        "columna": 10
+      },
+      {
+        "codigo": "TR-E102",
+        "linea": 2,
+        "columna": 11
+      },
+      {
+        "codigo": "TR-E201",
+        "linea": 2,
+        "columna": 11
+      },
+      {
+        "codigo": "TR-E101",
+        "linea": 4,
+        "columna": 11
+      },
+      {
+        "codigo": "TR-E104",
+        "linea": 6,
+        "columna": 4
+      },
+      {
+        "codigo": "TR-E103",
+        "linea": 7,
+        "columna": 5
+      }
+    ]
+  },
+  "w301_autos_negativo.trf": {
+    "caso": null,
+    "descripcion": "autos < 0 es siempre falsa porque autos ≥ 0 (S-04)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-W301",
+        "linea": 1,
+        "columna": 4
+      }
+    ]
+  },
+  "w302_bloque_vacio.trf": {
+    "caso": null,
+    "descripcion": "Bloque SI sin luces (S-05)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-W302",
+        "linea": 1,
+        "columna": 1
+      }
+    ]
+  },
+  "w303_sin_amarillo.trf": {
+    "caso": null,
+    "descripcion": "ROJO justo después de VERDE (S-06)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-W303",
+        "linea": 2,
+        "columna": 1
+      }
+    ]
+  },
+  "w304_condiciones_solapadas.trf": {
+    "caso": null,
+    "descripcion": "[41, ∞) y [31, ∞) se cruzan (S-07)",
+    "diagnosticos": [
+      {
+        "codigo": "TR-W304",
+        "linea": 6,
+        "columna": 1
+      }
+    ]
+  }
+}
