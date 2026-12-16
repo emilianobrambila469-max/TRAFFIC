@@ -1,0 +1,31 @@
+# ==========================================================
+#  Obra: Av. Insurgentes, carril izquierdo cerrado
+#  Regla para día hábil (lunes a viernes)
+# ==========================================================
+
+# Ciclo base: se ejecuta siempre, antes de revisar la demanda
+VERDE 30s
+AMARILLO 4s
+ROJO 30s
+
+
+# --- Hora pico: fila larga, dar más verde ---
+SI autos >= 60          # autos en [60, ∞)
+    VERDE 90s
+    AMARILLO 5s
+    ROJO 20s
+FIN
+
+# --- Conteo de referencia del aforo de la obra ---
+SI 30 == autos          # autos en [30, 30]
+    VERDE 45s
+    AMARILLO 5s
+    ROJO 30s
+FIN
+
+# --- Calle casi vacía: no detener a nadie sin necesidad ---
+SI autos < 6            # autos en [0, 5]
+    VERDE 15s
+    AMARILLO 3s
+    ROJO 45s
+FIN

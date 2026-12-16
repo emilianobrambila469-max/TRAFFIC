@@ -1,0 +1,8 @@
+# Horario de evento
+ROJO 10s          # se emite en todos los ciclos
+
+SI autos >= 100
+    VERDE 90s
+    AMARILLO 5s
+    ROJO 20s
+FIN

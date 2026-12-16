@@ -1,0 +1,11 @@
+# Reglas para la calle con obra
+SI autos > 40
+    VERDE 60s
+    AMARILLO 5s
+    ROJO 30s
+FIN
+SI autos <= 40
+    VERDE 30s
+    AMARILLO 5s
+    ROJO 45s
+FIN

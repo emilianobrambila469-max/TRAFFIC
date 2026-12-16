@@ -1,0 +1,15 @@
+# Regla para la obra de la avenida principal
+# Se usa entre semana en hora pico
+
+SI autos >= 40          # mucha demanda
+    VERDE 75s
+    AMARILLO 5s
+    ROJO 25s
+FIN
+
+
+SI autos <= 10          # calle casi vacía
+    VERDE 20s
+    AMARILLO 4s
+    ROJO 45s
+FIN
