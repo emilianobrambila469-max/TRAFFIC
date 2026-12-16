@@ -1,0 +1,15 @@
+# Programa sin errores de sintaxis pero con problemas de significado
+SI autos > 40
+    VERDE 60s
+    ROJO 0s
+FIN
+SI vehiculos > 10
+    VERDE 30s
+    AMARILLO 5s
+    ROJO 30s
+FIN
+SI autos >= 35
+FIN
+SI 3 > 3
+    VERDE 7200s
+FIN

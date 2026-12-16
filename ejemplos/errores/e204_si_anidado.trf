@@ -1,0 +1,6 @@
+SI autos > 40
+    SI autos > 80
+        ROJO 5s
+    FIN
+    VERDE 60s
+FIN

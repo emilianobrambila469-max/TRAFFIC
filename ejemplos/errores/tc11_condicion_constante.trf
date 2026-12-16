@@ -1,0 +1,5 @@
+SI 5 > 3
+    VERDE 60s
+    AMARILLO 5s
+    ROJO 30s
+FIN

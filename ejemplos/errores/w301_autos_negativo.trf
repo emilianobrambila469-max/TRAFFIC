@@ -1,0 +1,5 @@
+SI autos < 0
+    VERDE 60s
+    AMARILLO 5s
+    ROJO 30s
+FIN

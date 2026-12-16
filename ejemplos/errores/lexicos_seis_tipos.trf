@@ -1,0 +1,16 @@
+# Los seis tipos de error léxico en un solo archivo
+SI autos > 4@0
+    VERDE 60s
+    AMARILLO 5s
+    ROJO 30s
+FIN
+"aviso sin cerrar
+SI 3.14.15 < autos
+    VERDE 20s
+FIN
+SI mi-variable > 10
+FIN
+"texto \q con escape inválido"
+VERDE 15s
+/* comentario sin cerrar
+ROJO 99s

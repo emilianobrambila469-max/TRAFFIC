@@ -1,0 +1,3 @@
+SI conteo_de_autos_en_el_carril_izquierdo > 4
+    VERDE 60s
+FIN

@@ -1,0 +1,5 @@
+SI mi-variable > 5
+    VERDE 60s
+    AMARILLO 5s
+    ROJO 30s
+FIN

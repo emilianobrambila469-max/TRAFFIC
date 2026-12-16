@@ -1,0 +1,5 @@
+SI velocidad > 40
+    VERDE 60s
+    AMARILLO 5s
+    ROJO 30s
+FIN

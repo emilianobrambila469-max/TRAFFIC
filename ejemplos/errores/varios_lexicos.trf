@@ -1,0 +1,8 @@
+Si autos = 40
+    VERDE 60seg
+    AMARILLO 5s
+    ROJO 3@0s
+FIN
+SI conteo_de_autos_en_el_carril_izquierdo > 4
+    AZUL 10s
+FIN

@@ -1,0 +1,25 @@
+# Regla con errores de las dos fases
+SI autos >= 60
+    VERDE 90s
+    Amarillo 5s
+    ROJO 20seg
+FIN
+
+SI autos => 25
+    VERDE 60
+    AMARILLO 5s ROJO 30s
+    SI autos_carril_2 > 0
+        ROJO 10s
+    FIN
+FIN
+
+SI velocidad_maxima_permitida_en_el_tramo > 40
+    AZUL 15s
+    VERDE 1@5s
+FIN
+
+ROJO 30s
+FIN
+
+SI autos < 5
+    VERDE 15s
